@@ -1,0 +1,8 @@
+- name: Install LAMP for Laravel
+  hosts: localhost
+  become: true
+  vars_files:
+    - group_vars/all.yml
+  roles:
+    - common
+    - docker
